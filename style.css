@@ -1,0 +1,311 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+.login-page{
+  padding: 10px;
+  background-color: #f3898d4b;
+
+}
+
+.main-page {
+  display: none;
+  
+  margin-top: -20px;
+}
+
+
+
+.card{
+  background-color: rgba(255, 255, 255, 0.76);
+  padding: 75px 10px;
+  width: 35%;
+  display: block;
+  margin: 0 auto;
+  margin-top: 2%;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.138);
+}
+
+  .mark{
+    width:60px;
+    height:60px;
+    border-radius:12px;
+    background:var(--accent);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-left: 45%;
+    margin-bottom:28px;
+    background-color: #fd6569;
+    
+    box-shadow: 0 8px 20px -6px rgba(253,101,105,0.55);
+  }
+  .mark svg{ width:22px; height:22px; }
+
+.inp1 {
+  margin-left: 5%;
+  margin-top: 5px;
+  padding: 10px 300px 10px 10px;
+  border-radius: 5px;
+  border: 1px solid black;
+  outline: none;
+}
+
+.inp1:hover{
+  cursor: pointer;
+  border: 2px solid black;
+  box-shadow: 0px 5px 15px #f374788b;
+}
+
+.row1{
+ margin-top: -5px;
+ margin-left: 5%;
+}
+
+.row2{
+ margin-top: 15px;
+ margin-left: 5%;
+}
+
+.inp2 {
+  margin-top: 5px;
+  width: 75px;
+  padding: 10px 390px 10px 10px;
+  border-radius: 5px;
+   border: 1px solid black;
+}
+.inp2:hover{
+  cursor: pointer;
+  border: 2px solid black;
+   box-shadow: 0px 5px 15px #f374788b;
+}
+
+.inp3 {
+  margin-top: 5px; 
+  padding: 10px 300px 10px 10px;
+  border-radius: 5px;
+   border: 1px solid black;
+}
+.inp3:hover{
+  cursor: pointer;
+  border: 2px solid black;
+   box-shadow: 0px 5px 15px #f374788b;
+}
+
+
+.log-btn{
+  margin-left: 25%;
+  
+  margin-top: 50px;
+  background-color: #fb7074dd;
+  border-radius: 10px;
+  padding:15px 100px;
+font-size:17px;
+font-weight:600;
+cursor: pointer;
+
+}
+
+.log-btn:hover{
+  transform: translateY(-2px);
+}
+
+.navbar {
+  background-color: #fd656a;
+  padding: 20px 0px 20px 30px;
+  font-size: large;
+}
+
+.message {
+  text-align: center;
+  margin-top: 10%;
+}
+
+.message img {
+  height: 100px;
+  width: 100px;
+}
+
+.message h2 {
+  font-size: 35px;
+  margin-top: 5px;
+}
+
+.message h3 {
+  color: #797878;
+  font-size: 25px;
+}
+
+.message b {
+  color: black;
+  font-size: 25px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 25px;
+  gap: 85px;
+}
+
+.book-container {
+  padding: 15px;
+  width: 25%;
+  background-color: rgb(0, 0, 0);
+  color: rgb(255, 255, 255);
+  border-radius: 10px;
+  margin: 15px;
+}
+
+.book-container h2 {
+  color: #fd6569;
+}
+
+.book-container h4 {
+  margin-top: 10px;
+}
+
+.book-container p {
+  margin-top: 20px;
+
+  word-wrap: break-word;
+}
+
+.book-container button {
+  background-color: #fd6569;
+  border-radius: 5px;
+  border: none;
+  margin-top: 30px;
+  margin-left: 43%;
+  padding: 5px;
+}
+
+.book-container button:hover {
+  cursor: pointer;
+}
+
+.plus {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 10000;
+  background-color: #fd6569;
+  border: none;
+  border-radius: 50%;
+  font-size: 40px;
+  width: 80px;
+  height: 80px;
+  color: rgb(0, 0, 0);
+}
+
+.plus:hover {
+  cursor: pointer;
+}
+
+.overlay {
+  position: absolute;
+  background-color: black;
+  opacity: 0.88;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  display: none;
+}
+
+.popup {
+  position: absolute;
+  z-index: 100;
+  background-color: #fd6569;
+  padding: 10px;
+  height: 280px;
+  width: 500px;
+  margin-left: 35%;
+  top: 25%;
+  border-radius: 10px;
+  display: none;
+}
+
+.popup h2 {
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 10px;
+}
+
+.popup input {
+  background-color: transparent;
+  width: 90%;
+  padding: 5px 5px 0px 5px;
+  margin: 5px;
+  margin-left: 20px;
+  border: none;
+  border-bottom: solid black 2px;
+
+  margin-bottom: 20px;
+}
+
+#book-title::placeholder {
+  font-size: 17px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+#book-author::placeholder {
+  font-size: 17px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.popup textarea::placeholder {
+  font-size: 17px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.popup textarea {
+  width: 87.5%;
+  background: transparent;
+  margin: 5px;
+  border: solid 2px;
+  margin-left: 20px;
+  padding: 5px 10px 30px 10px;
+}
+
+.popup input:focus {
+  outline: none;
+}
+
+.popup textarea:focus {
+  outline: none;
+}
+
+.popbtn {
+  background-color: black;
+  color: white;
+  margin-left: 20px;
+  padding: 8px;
+  border: none;
+  margin-top: 5px;
+}
+
+.popbtn1 {
+  background-color: black;
+  color: white;
+  margin-left: 20;
+  padding: 8px;
+  margin-left: 10px;
+  border: none;
+  margin-top: 5px;
+}
+
+.popbtn:hover {
+  cursor: pointer;
+}
+
+.popbtn1:hover {
+  cursor: pointer;
+}

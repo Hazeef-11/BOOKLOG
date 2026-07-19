@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📚 BOOKLOG</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+        <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+
+</head>
+
+<body>
+
+     <div class="login-page">
+
+       <div id="login" class="card">
+
+        <div class="mark">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12Z" fill="white"/>
+        <path d="M12 14.4c-4.4 0-8.4 2.6-8.4 6v1.2h16.8V20.4c0-3.4-4-6-8.4-6Z" fill="white" opacity="0.85"/>
+      </svg>
+    </div>
+          <h1 style="text-align: center; ">Welcome</h1>
+          
+          <h2 style="text-align: center; margin-top: 15px;">Sign in to continue to BookSky</h2>
+          <div style="margin-top: 50px;">
+          <label for="" style="margin-left: 5%; ;"><b><i class="fa-solid fa-user" style="color: rgb(253, 101, 105);"></i>  Full Name</b></label><br>
+          <input  id="inp1" class="inp1" type="text"  placeholder="Ahamed Hazeef" > 
+          </div>
+        
+              <div class="row2">
+             <label for=""><b> <i class="fa-solid fa-envelope" style="color: rgb(253, 101, 105);"></i> Email</b></label><br>
+              <input id="inp3" class="inp3" type="text" placeholder="example@gmail.com">
+              </div><br>
+              <div class="row1">
+              <label for=""><i class="fa-solid fa-key" style="color: rgb(253, 101, 105);"></i>   <b>Password</b></label><br>
+          <input id="inp2" class="inp2" type="password" placeholder="••••••••"> 
+          </div>
+
+        
+        <button class="log-btn" onclick="main()">Sign in  → </button>
+
+          
+       </div>
+
+     </div>
+    <div id="page" class="main-page">
+
+    <div class="navbar">
+        <h1>BOOKLOG</h1>
+    </div>
+    <div class="container" id="contn"></div>
+
+    <div class="message" id="message-1">
+        
+        <img src="stack-of-books.png" alt="">
+        <h2> No books added yet</h2>
+        <h3>Click the <b>+</b> button to add your first book </h3>
+    </div>
+
+
+
+    <div class="overlay" id="over"></div>
+    <div class="popup" id="pop">
+        <h2>Add Book</h2>
+        <input type="text" placeholder="Book Title" id="book-title">
+        <input type="text" placeholder="Book Author" id="book-author">
+        <textarea name="" id="book-des" placeholder="Short Description....."></textarea>
+        <button class="popbtn" id="popbut">ADD</button>
+        <button class="popbtn1" id="cancel-button">CANCEL</button>
+    </div>
+
+
+    <button class="plus" id="pluss" onclick="change()">+</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
