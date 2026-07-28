@@ -1,6 +1,7 @@
 * {
   margin: 0;
   padding: 0;
+  
 }
 
 body {
@@ -8,8 +9,9 @@ body {
 }
 
 .login-page{
-  padding: 10px;
+ padding: 23px 0px;
   background-color: #f3898d4b;
+  height: 100%;
 
 }
 
@@ -27,9 +29,10 @@ body {
   width: 35%;
   display: block;
   margin: 0 auto;
-  margin-top: 2%;
+  margin-top: 0.3%;
   border-radius: 20px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.138);
+  box-sizing: border-box;
 }
 
   .mark{
@@ -49,52 +52,75 @@ body {
   .mark svg{ width:22px; height:22px; }
 
 .inp1 {
-  margin-left: 5%;
+  
   margin-top: 5px;
-  padding: 10px 300px 10px 10px;
+  padding: 10px 200px 10px 10px;
   border-radius: 5px;
   border: 1px solid black;
-  outline: none;
+  
 }
 
 .inp1:hover{
   cursor: pointer;
-  border: 2px solid black;
+  border: 1px solid black;
   box-shadow: 0px 5px 15px #f374788b;
+}
+
+.row3{
+  margin-top: 50px;
+  text-align: center;
+ 
+  
+}
+
+.row3 label{
+  margin-left: -50%;
+
 }
 
 .row1{
  margin-top: -5px;
- margin-left: 5%;
+  text-align: center;
+  
+}
+
+.row1 label{
+  margin-left: -50%;
 }
 
 .row2{
  margin-top: 15px;
- margin-left: 5%;
+  text-align: center;
 }
+
+.row2 label{
+  margin-left: -58%;
+}
+
+
 
 .inp2 {
   margin-top: 5px;
   width: 75px;
-  padding: 10px 390px 10px 10px;
+  padding: 10px 290px 10px 10px;
   border-radius: 5px;
    border: 1px solid black;
 }
 .inp2:hover{
   cursor: pointer;
-  border: 2px solid black;
+  border: 1px solid black;
    box-shadow: 0px 5px 15px #f374788b;
 }
 
 .inp3 {
   margin-top: 5px; 
-  padding: 10px 300px 10px 10px;
+  padding: 10px 200px 10px 10px;
   border-radius: 5px;
    border: 1px solid black;
 }
 .inp3:hover{
   cursor: pointer;
-  border: 2px solid black;
+  border: 1px solid black;
    box-shadow: 0px 5px 15px #f374788b;
 }
 
@@ -123,6 +149,10 @@ cursor: pointer;
   text-align: center;
 }
 
+.navbar h1{
+     margin-top: 1.5%;
+  }
+
 .message {
   text-align: center;
   margin-top: 10%;
@@ -145,7 +175,8 @@ cursor: pointer;
 
 .message b {
   color: black;
-  font-size: 25px;
+  font-size: 23px;
+  
 }
 
 .container {
@@ -309,4 +340,235 @@ cursor: pointer;
 
 .popbtn1:hover {
   cursor: pointer;
+}
+
+@media screen and (max-width: 435px) {
+
+  .login-page {
+    padding: 15px;
+  }
+
+  .card {
+    width: 90%;
+    padding: 40px 20px;
+    
+  }
+
+  .card label{
+    font-size: 12px;
+  }
+
+  .mark {
+    margin-left: calc(50% - 30px); 
+  }
+
+  .inp1,
+  .inp3 {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-left: 0;
+  }
+
+  .inp2 {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+  }
+
+  .row1,
+  .row2 {
+    margin-left: 0;
+  }
+
+  .row1 label,.row3 label{
+    margin-left: -75%;
+  }
+
+  .row2 label{
+     margin-left: -83%;
+  }
+
+  .log-btn {
+    margin-left: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+  }
+
+  .navbar {
+    padding: 15px;
+    font-size: medium;
+  }
+  .navbar h1{
+     margin-top: 25px;
+  }
+
+  .container {
+    gap: 15px;
+    padding: 15px;
+    justify-content: center;
+  }
+
+  .book-container {
+    width: 100%;
+    margin: 8px 0;
+  }
+
+  .book-container button {
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .popup {
+    width: 88%;
+    height: auto;
+    margin-left: 2.5%;
+    top: 15%;
+    padding: 15px;
+  }
+
+  .popup input,
+  .popup textarea {
+    width: 82%;
+    margin-left: 15px;
+  }
+
+  .plus {
+    width: 60px;
+    height: 60px;
+    font-size: 30px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .message {
+  text-align: center;
+  margin-top: 25%;
+}
+  .message h2 {
+    font-size: 24px;
+  }
+
+  .message h3 {
+    font-size: 18px;
+  }
+
+  .message b{
+    font-size: 15px;
+  }
+  
+}
+
+
+@media (max-width: 380px) {
+
+  .card {
+    width: 90%;
+    padding: 30px 15px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  h2 {
+    font-size: 15px;
+  }
+
+  .log-btn {
+    padding: 13px 0;
+    font-size: 15px;
+  }
+ 
+  .message {
+  text-align: center;
+  margin-top: 30%;
+}
+  
+
+  .popup h2 {
+    margin-left: 10px;
+  }
+
+  .popup input,
+  .popup textarea {
+    margin-left: 10px;
+    width: 85%;
+  }
+
+  .popbtn,
+  .popbtn1 {
+    padding: 7px;
+    font-size: 14px;
+  }
+}
+
+
+@media (max-width: 320px) {
+
+  
+
+  .card {
+    width: 90%;
+    padding: 25px 15px;
+    border-radius: 12px;
+   
+  }
+
+  .mark {
+    width: 50px;
+    height: 50px;
+  }
+
+  h1 {
+    font-size: 19px;
+  }
+
+  h2 {
+    font-size: 13px;
+  }
+
+  .log-btn {
+    padding: 12px 0;
+    font-size: 14px;
+  }
+
+  .row1 label,.row3 label{
+    margin-left: -70%;
+  }
+
+  .row2 label{
+     margin-left: -80%;
+  }
+  
+
+  .container {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .plus {
+    width: 55px;
+    height: 55px;
+    font-size: 26px;
+  }
+
+  .popup {
+    width: 86%;
+    
+  }
+
+  .popup h2 {
+    font-size: 18px;
+  }
+
+  .message {
+  text-align: center;
+  margin-top: 40%;
+}
+
+  .message h3{
+    font-size: 15px;
+  }
 }

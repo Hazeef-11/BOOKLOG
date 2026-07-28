@@ -18,7 +18,7 @@ function main(){
     alert("Enter all the login details ")
   }
   else{
-   login.style.display="none";
+   loginpage.style.display="none";
    page.style.display="block"
   }
 }
@@ -75,7 +75,11 @@ popupbutton.addEventListener("click", function () {
 
 function deletebook(event) {
   event.target.parentElement.remove()
-  messagee.style.display="block;"
+  let books = document.querySelectorAll(".book-container");
+  if(books.length === 0){
+
+  messagee.style.display="block";
+  }
 }
 
 
