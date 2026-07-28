@@ -346,11 +346,13 @@ cursor: pointer;
 
   .login-page {
     padding: 15px;
+    height: 96vh;
   }
 
   .card {
     width: 90%;
     padding: 40px 20px;
+    margin-top: 10px;
     
   }
 
@@ -424,7 +426,7 @@ cursor: pointer;
     width: 88%;
     height: auto;
     margin-left: 2.5%;
-    top: 15%;
+    margin-top: 0%;
     padding: 15px;
   }
 
@@ -444,7 +446,7 @@ cursor: pointer;
 
   .message {
   text-align: center;
-  margin-top: 25%;
+  margin-top: 32.5%;
 }
   .message h2 {
     font-size: 24px;
@@ -463,9 +465,14 @@ cursor: pointer;
 
 @media (max-width: 380px) {
 
+   .login-page{
+    height: 96vh;
+  }
+
   .card {
     width: 90%;
     padding: 30px 15px;
+    margin-top: 50px;
   }
 
   h1 {
@@ -483,7 +490,7 @@ cursor: pointer;
  
   .message {
   text-align: center;
-  margin-top: 30%;
+  margin-top: 37.5%;
 }
   
 
@@ -506,11 +513,15 @@ cursor: pointer;
 
 
 @media (max-width: 320px) {
+  .login-page{
+    height: 96vh;
+  }
 
   .card {
     width: 90%;
     padding: 25px 15px;
     border-radius: 12px;
+    margin-top: 50px;
    
   }
 
@@ -563,7 +574,7 @@ cursor: pointer;
 
   .message {
   text-align: center;
-  margin-top: 40%;
+  margin-top: 50%;
 }
 
   .message h3{
