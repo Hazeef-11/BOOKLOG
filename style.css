@@ -9,9 +9,9 @@ body {
 }
 
 .login-page{
- padding: 23px 0px;
+ padding: 2% 0%;
   background-color: #f3898d4b;
-  height: 100%;
+  height: 100vh;
 
 }
 
@@ -25,7 +25,8 @@ body {
 
 .card{
   background-color: rgba(255, 255, 255, 0.76);
-  padding: 75px 10px;
+  padding: 4% 2%;
+  height: 90%;
   width: 35%;
   display: block;
   margin: 0 auto;
@@ -36,25 +37,33 @@ body {
 }
 
   .mark{
-    width:60px;
-    height:60px;
-    border-radius:12px;
+    width : 12%;
+    height: 12%;
+    border-radius:20%;
     background:var(--accent);
     display:flex;
     align-items:center;
     justify-content:center;
-    margin-left: 45%;
-    margin-bottom:28px;
+    margin-left: 43%;
+    margin-bottom: 5%;
     background-color: #fd6569;
     
     box-shadow: 0 8px 20px -6px rgba(253,101,105,0.55);
   }
-  .mark svg{ width:22px; height:22px; }
+  .mark svg{ width:40%; height:40%; }
+
+  .Welcome{
+    text-align: center;
+    
+  }
+  
+
+
 
 .inp1 {
   
-  margin-top: 5px;
-  padding: 10px 200px 10px 10px;
+  margin-top: 1%;
+  padding: 2% 40% 2% 2%;
   border-radius: 5px;
   border: 1px solid black;
   
@@ -67,44 +76,43 @@ body {
 }
 
 .row3{
-  margin-top: 50px;
+  margin-top: 10%;
   text-align: center;
  
   
 }
 
 .row3 label{
-  margin-left: -50%;
+  margin-left: -55%;
 
 }
 
 .row1{
- margin-top: -5px;
+ margin-top: 5%;
   text-align: center;
   
 }
 
 .row1 label{
-  margin-left: -50%;
+  margin-left: -55%;
 }
 
 .row2{
- margin-top: 15px;
+ margin-top: 5%;
   text-align: center;
 }
 
 .row2 label{
-  margin-left: -58%;
+  margin-left: -62%;
 }
 
 
 
 .inp2 {
-  margin-top: 5px;
-  width: 75px;
-  padding: 10px 290px 10px 10px;
+  margin-top: 1%;
+  padding: 2% 40% 2% 2%;
   border-radius: 5px;
-   border: 1px solid black;
+  border: 1px solid black;
 }
 .inp2:hover{
   cursor: pointer;
@@ -113,10 +121,10 @@ body {
 }
 
 .inp3 {
-  margin-top: 5px; 
-  padding: 10px 200px 10px 10px;
+ margin-top: 1%;
+  padding: 2% 40% 2% 2%;
   border-radius: 5px;
-   border: 1px solid black;
+  border: 1px solid black;
 }
 .inp3:hover{
   cursor: pointer;
@@ -126,12 +134,12 @@ body {
 
 
 .log-btn{
-  margin-left: 25%;
-  
-  margin-top: 50px;
+  display: flex;
+  margin: auto;
+  margin-top: 10%;
   background-color: #fb7074dd;
   border-radius: 10px;
-  padding:15px 100px;
+  padding:3% 20%;
 font-size:17px;
 font-weight:600;
 cursor: pointer;
@@ -139,7 +147,8 @@ cursor: pointer;
 }
 
 .log-btn:hover{
-  transform: translateY(-2px);
+  transition: 0.3s;
+  transform: scale(1.05);
 }
 
 .navbar {
@@ -155,7 +164,7 @@ cursor: pointer;
 
 .message {
   text-align: center;
-  margin-top: 10%;
+ margin: 10%;
 }
 
 .message img {
@@ -345,14 +354,16 @@ cursor: pointer;
 @media screen and (max-width: 435px) {
 
   .login-page {
-    padding: 15px;
-    height: 96vh;
+    
+    height: 100vh;
   }
 
   .card {
+    height: auto;
     width: 90%;
-    padding: 40px 20px;
-    margin-top: 10px;
+    padding: 15% 10%;
+    margin-top: 10%;
+    box-sizing: border-box;
     
   }
 
@@ -362,27 +373,33 @@ cursor: pointer;
 
   .mark {
     margin-left: calc(50% - 30px); 
+    padding: 7% 5%;
+  }
+
+  .Welcome{
+    font-size: 30px;
+    
+  }
+
+  .card h2{
+    font-size: 18px;
   }
 
   .inp1,
   .inp3 {
     width: 100%;
     box-sizing: border-box;
-    padding: 10px;
+    padding:  2.5%;
     margin-left: 0;
   }
 
   .inp2 {
     width: 100%;
     box-sizing: border-box;
-    padding: 10px;
+    padding: 2.5%;
   }
 
-  .row1,
-  .row2 {
-    margin-left: 0;
-  }
-
+  
   .row1 label,.row3 label{
     margin-left: -75%;
   }
@@ -393,9 +410,12 @@ cursor: pointer;
 
   .log-btn {
     margin-left: 0;
-    width: 100%;
-    padding: 15px 0;
+    display: flex;
+    margin: auto;
+    margin-top: 15%;
     text-align: center;
+    padding: 4% 25%;
+    
   }
 
   .navbar {
@@ -457,11 +477,16 @@ cursor: pointer;
   }
 
   .message h3 {
-    font-size: 18px;
+    font-size: 15px;
   }
 
   .message b{
     font-size: 15px;
+  }
+
+   .message img{
+   height: 75px;
+   width: 75px;
   }
   
 }
@@ -470,14 +495,19 @@ cursor: pointer;
 @media (max-width: 380px) {
 
    .login-page{
-    height: 96vh;
+    height: 100vh;
   }
 
   .card {
     width: 90%;
-    padding: 30px 15px;
-    margin-top: 50px;
-  }
+    padding: 10% 5%;
+    margin-top: 20%;
+    }
+ .card h2{
+  font-size: 15px;
+
+ }
+   
 
   .navbar h1{
     font-size: 25px;
@@ -492,7 +522,7 @@ cursor: pointer;
   }
 
   .log-btn {
-    padding: 13px 0;
+    padding: 4% 20%;
     font-size: 15px;
   }
  
@@ -544,21 +574,27 @@ cursor: pointer;
 
 @media (max-width: 320px) {
   .login-page{
-    height: 96vh;
+    height: 100vh;
   }
 
   .card {
     width: 90%;
-    padding: 25px 15px;
+    padding: 10% 5%;
     border-radius: 12px;
-    margin-top: 50px;
+    margin-top: 30%;
    
   }
 
-  .mark {
-    width: 50px;
-    height: 50px;
+  .card h1{
+    font-size: 25px;
   }
+  .card h2{
+    font-size: 15px;
+  }
+
+
+
+  
 
   h1 {
     font-size: 19px;
@@ -569,7 +605,7 @@ cursor: pointer;
   }
 
   .log-btn {
-    padding: 12px 0;
+    padding: 4% 20%;
     font-size: 14px;
   }
 
@@ -608,6 +644,8 @@ cursor: pointer;
 }
 
   .message h3{
-    font-size: 15px;
+    font-size: 13px;
   }
+
+ 
 }
